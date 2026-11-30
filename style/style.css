@@ -9,7 +9,9 @@ color: #b80000;
 }
 
 body{
-max-width: 1088px;
+max-width: 80ch; 1088px;
 line-height: 160%;
+margin: auto;
+padding 0 1rem;
 
 }
