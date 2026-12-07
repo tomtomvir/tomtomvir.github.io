@@ -11,9 +11,53 @@
 	<a href="../index.html">Home</a>
 	<h1>I love <a href="https://www.gnu.org/software/groff/">groff</a></h1>
 
+	<p>This is an example of the source code of a document made using groff.</p>
+	<p>
+	<pre>
+.nr PS 11
+.nr VS 15
+.ds FAM T
+.2C
+.TL
+Il nostro futuro con l'IA
+.AU
+Tommaso Virgilii
+1 Dicembre 2026
+.NH
+Presente, passato
+.LP
+Quando, oramai quattro anni fa, fu per la prima volta distribuito ChatGPT sentii subito qualcosa di strano, una sensazione per nulla piacevole, e allo stesso tempo un brivido di meraviglia e curiosità.
+Ricordo di averlo impiegato fin da subito, non appena era d'aiuto per il mio lavoro. D'altronde noi fisici siamo sempre i primi a utilizzare una tecnologia quando emerge, non abbiamo pietà neanche di noi stessi e non ci importa quali siano le conseguenze: se qualcosa porta un risultato la usiamo senza farci problemi.
+.PP
+L'ultimo anno Gemini è diventato il primo fra i miei maestri, quasi che ogni cosa che chiedo la debba chiedere a lui.
+.QS
+ \(lqPrima o poi si fermerà nella sua crescita, qualche vincolo fisico ci sarà.\(rq
+.QE
+Una cosa è però certa nel migliore dei casi l'IA sarà una tutrice benevola non uno strumento ai nostri ordini, come un padre non è uno strumento per il figlio infante.
+I colli di bottiglia per l'IA sono quindi due:
+.IP - 2
+L'intrruzione dell'intervento umano.
+.IP - 2
+La mancanza di computer.
+.NH
+Una speranza
+.PP
+Per questo mondo nuovo c'è da sperare, perché molte belle cose se ne possono trarre e ne ho già tratto. Cose materiali, filosofiche e lezioni di moralità. Tutto poi è contornato da una speranza che le cose in fin dei conti si capiscano e si risolvano. Purtroppo bisogna aggiungre
+	</pre>
+	</p>
 
 
-    <h2></h2>
+
+	<p> To compile it you must save it in a file for example foo.me and compile it to pdf using:</p>
+	<p>
+	<tt>
+        $ groff -T pdf -K utf8 -ms &gt; foo.pdf
+	</tt>
+	</p>
+
+
+
+
     
     
     <p>Thanks for the attention, 06-Dec-2026, Rome, <i>Tommaso Virgilii</i>.</p>
